@@ -1,0 +1,147 @@
+.home {
+  height: 100dvh;
+  overflow: auto;
+  background: #14171d;
+}
+.home-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border-bottom: 1px solid var(--border);
+  background: var(--panel);
+  padding: 16px 4vw;
+}
+.home-head .upload {
+  width: auto;
+  margin: 0;
+  padding: 9px 15px;
+}
+.home-content {
+  max-width: 1180px;
+  padding: 52px 32px;
+  margin: auto;
+}
+.home-content h1 {
+  font-size: 28px;
+  margin-bottom: 26px;
+}
+.home-sections {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 390px), 1fr));
+  gap: 22px;
+  align-items: start;
+}
+.home-section {
+  border: 1px solid var(--border);
+  background: var(--panel);
+  border-radius: 14px;
+  padding: 22px;
+  min-width: 0;
+}
+.section-title {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+}
+.section-title small {
+  margin-left: auto;
+  font-size: 13px;
+}
+.section-title svg {
+  color: var(--accent);
+}
+.new-projects {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin: 22px 0;
+}
+.new-projects button {
+  border: 1px solid #363d4a;
+  background: #252a35;
+  padding: 9px 12px;
+  font-size: 12px;
+  white-space: normal;
+  text-align: left;
+}
+.new-projects button.new-main {
+  background: #293553;
+  border-color: #3b4d79;
+  color: #dce4ff;
+}
+.new-projects button:hover:not(:disabled) {
+  background: #344467;
+  border-color: #7c94dc;
+}
+.catalog {
+  border-top: 1px solid var(--border);
+}
+.catalog-item {
+  display: flex;
+  align-items: center;
+  border-bottom: 1px solid var(--border);
+  gap: 10px;
+  padding: 5px 0;
+}
+.catalog-item:last-child {
+  border: 0;
+}
+.catalog-open {
+  flex: 1;
+  min-width: 0;
+  justify-content: flex-start;
+  gap: 12px;
+  text-align: left;
+  padding: 10px 6px;
+}
+.catalog-open svg {
+  color: #99a5bc;
+}
+.catalog-open span {
+  min-width: 0;
+}
+.catalog-open strong {
+  font-weight: 500;
+  display: block;
+  text-overflow: ellipsis;
+  overflow: hidden;
+}
+.catalog-open small {
+  display: block;
+  margin-top: 5px;
+}
+.catalog-empty {
+  margin: 24px 0 8px;
+  text-align: center;
+}
+.home-button {
+  font-size: 14px;
+  font-weight: 600;
+  letter-spacing: 0;
+}
+.menu-dismiss {
+  position: fixed;
+  inset: 0;
+  z-index: 11;
+}
+@media (max-width: 920px) {
+  header .brand.home-button {
+    display: flex;
+    font-size: 12px;
+    gap: 5px;
+  }
+  .home-content {
+    padding: 30px 16px;
+  }
+  .home-section {
+    padding: 16px;
+  }
+}
+@media (max-width: 700px) {
+  header .brand.home-button {
+    font-size: 0;
+  }
+  .home-content h1 {
+    font-size: 24px;
+  }
+}

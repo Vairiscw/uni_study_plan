@@ -1,0 +1,1187 @@
+{
+  "categories": [
+    {
+      "id": "4186aa2a-eb7f-41ee-ba1c-bae064ff7394",
+      "name": "Курс МФТИ",
+      "color": "#5A5EE4"
+    },
+    {
+      "id": "72a4cb05-4174-4596-a916-26d2c69f72cf",
+      "name": "Курс Яндекс",
+      "color": "#EAC532"
+    },
+    {
+      "id": "22863632-e633-4dbc-adb3-3f6beb8c692d",
+      "name": "Курс МТС",
+      "color": "#F11212"
+    },
+    {
+      "id": "7bfb788d-fb75-4109-bc36-6926b9f17522",
+      "name": "Курс Сбер",
+      "color": "#7BCE4F"
+    },
+    {
+      "id": "ce249138-c951-4789-8e70-34c7ab2b8baa",
+      "name": "Курс 1С",
+      "color": "#AB37DD"
+    },
+    {
+      "id": "71fd88d7-0d17-42cc-a920-52a34458d046",
+      "name": "Предметы по выбору",
+      "color": "#F8B463"
+    },
+    {
+      "id": "a1413c9f-7844-4d49-a52d-5b27fe66ceae",
+      "name": "Проекты",
+      "color": "#8B8B8B"
+    },
+    {
+      "id": "31243484-b673-4395-9a65-d9e211ad7783",
+      "name": "Общеуниверситетский курс",
+      "color": "#C1C1C1"
+    }
+  ],
+  "courses": [
+    {
+      "id": "236e7384-40b7-484b-af8d-11e89756b9ed",
+      "name": "1 курс",
+      "kind": "course",
+      "style": {},
+      "items": [
+        {
+          "id": "cc3b9fe6-9038-41e9-9485-d47013090e2f",
+          "name": "1 семестр",
+          "kind": "semester",
+          "style": {},
+          "items": [
+            {
+              "id": "35ee9430-afcd-442b-aa64-3c96a40116dc",
+              "name": "Введение\nв математический\nанализ",
+              "kind": "subject",
+              "style": {},
+              "category": "4186aa2a-eb7f-41ee-ba1c-bae064ff7394"
+            },
+            {
+              "id": "412c5150-b2f9-4d87-9585-9c37c26f8da0",
+              "name": "Аналитическая\nгеометрия",
+              "kind": "subject",
+              "style": {},
+              "category": "4186aa2a-eb7f-41ee-ba1c-bae064ff7394"
+            },
+            {
+              "id": "ebbd87a7-46e8-4f4f-810b-3c2a7e8af591",
+              "name": "Дискретная\nматематика",
+              "kind": "subject",
+              "style": {},
+              "category": "4186aa2a-eb7f-41ee-ba1c-bae064ff7394"
+            },
+            {
+              "id": "668e17fe-b919-46fe-91aa-c49627895b18",
+              "name": "Введение в\nпрограммирование\nи алгоритмы",
+              "kind": "subject",
+              "style": {},
+              "category": "72a4cb05-4174-4596-a916-26d2c69f72cf"
+            },
+            {
+              "id": "35271c0c-e5f4-4842-af41-447197ede53c",
+              "name": "Практикум по\nпрограммированию\nи алгоритмам",
+              "kind": "subject",
+              "style": {},
+              "category": "72a4cb05-4174-4596-a916-26d2c69f72cf"
+            },
+            {
+              "id": "42983eb7-63e8-4a74-838c-b92556f3d9b9",
+              "name": "Инструменты\nразработчика",
+              "kind": "subject",
+              "style": {},
+              "category": "4186aa2a-eb7f-41ee-ba1c-bae064ff7394"
+            },
+            {
+              "id": "df255fef-3ca5-409c-a204-1c993288a860",
+              "name": "Язык программирования\n(отбор)",
+              "kind": "group",
+              "style": {},
+              "items": [
+                {
+                  "id": "e22fb76d-f6a7-4cae-9cfc-d8ec5f028dd4",
+                  "name": "Программирование\nна языке С++",
+                  "kind": "subject",
+                  "style": {},
+                  "category": "72a4cb05-4174-4596-a916-26d2c69f72cf"
+                },
+                {
+                  "id": "ed84a474-7674-4693-be8b-7fd5d182df14",
+                  "name": "Программирование\nна языке Java",
+                  "kind": "subject",
+                  "style": {},
+                  "category": "22863632-e633-4dbc-adb3-3f6beb8c692d"
+                }
+              ],
+              "spacing": 16,
+              "inset": 43,
+              "offset": 27,
+              "trailing": 2
+            },
+            {
+              "id": "59c88582-47dd-4272-b30b-10fd74ad0838",
+              "name": "Иностранный язык",
+              "kind": "subject",
+              "style": {},
+              "category": "31243484-b673-4395-9a65-d9e211ad7783"
+            },
+            {
+              "id": "72baee5f-6b8a-4c78-84b8-65250316d959",
+              "name": "Физическая культура",
+              "kind": "subject",
+              "style": {},
+              "category": "31243484-b673-4395-9a65-d9e211ad7783"
+            },
+            {
+              "id": "7e4f35d1-6129-4184-a7c5-bf70a0a4debb",
+              "name": "Безопасность\nжизнедеятельности",
+              "kind": "subject",
+              "style": {},
+              "category": "31243484-b673-4395-9a65-d9e211ad7783"
+            },
+            {
+              "id": "424e0993-d013-4b44-8ab8-06406ac22f9a",
+              "name": "Проектный практикум",
+              "kind": "practice",
+              "style": {},
+              "category": "a1413c9f-7844-4d49-a52d-5b27fe66ceae"
+            }
+          ],
+          "width": 1,
+          "inset": 39,
+          "spacing": 21,
+          "offset": 13
+        },
+        {
+          "id": "575bc9ac-1786-4ce9-adba-d4c5bfb15a1c",
+          "name": "2 семестр",
+          "kind": "semester",
+          "style": {},
+          "items": [
+            {
+              "id": "400a4e41-30f7-4ab5-bee1-4587097042dd",
+              "name": "Многомерный анализ,\nинтегралы и ряды",
+              "kind": "subject",
+              "style": {},
+              "category": "4186aa2a-eb7f-41ee-ba1c-bae064ff7394"
+            },
+            {
+              "id": "07fe1728-4976-4e28-8a2b-a20c23ae06c2",
+              "name": "Линейная алгебра",
+              "kind": "subject",
+              "style": {},
+              "category": "4186aa2a-eb7f-41ee-ba1c-bae064ff7394"
+            },
+            {
+              "id": "3c5e6d67-a4e1-4ed6-891d-1632821fe810",
+              "name": "Математическая логика\nи теория алгоритмов",
+              "kind": "subject",
+              "style": {},
+              "category": "4186aa2a-eb7f-41ee-ba1c-bae064ff7394"
+            },
+            {
+              "id": "c55fae30-7977-4ce5-833e-cf99d142a88d",
+              "name": "Алгоритмы\nи сруктуры данных",
+              "kind": "subject",
+              "style": {},
+              "category": "72a4cb05-4174-4596-a916-26d2c69f72cf"
+            },
+            {
+              "id": "57a24e54-b96a-4f6f-ab74-6be195c4d3f4",
+              "name": "Практикум по\nалгоритмам и\nструктурам данных",
+              "kind": "subject",
+              "style": {},
+              "category": "72a4cb05-4174-4596-a916-26d2c69f72cf"
+            },
+            {
+              "id": "c3b814f2-e8fc-42a5-a2a2-85da621dcaca",
+              "name": "Программирование на\nPython",
+              "kind": "subject",
+              "style": {},
+              "category": "22863632-e633-4dbc-adb3-3f6beb8c692d"
+            },
+            {
+              "id": "545e1cf8-7098-49c6-93d1-4ab16154c0bf",
+              "name": "Фронтенд-разработка",
+              "kind": "subject",
+              "style": {},
+              "category": "72a4cb05-4174-4596-a916-26d2c69f72cf"
+            },
+            {
+              "id": "bc93939c-cd7e-4b30-9868-7801a777b88b",
+              "name": "Язык программирования\n(продолжение)",
+              "kind": "group",
+              "style": {},
+              "items": [
+                {
+                  "id": "76451426-7988-430a-8975-3b17eb0a119f",
+                  "name": "Программирование\nна языке С++",
+                  "kind": "subject",
+                  "style": {},
+                  "category": "72a4cb05-4174-4596-a916-26d2c69f72cf"
+                },
+                {
+                  "id": "016fe089-67da-47c1-8223-cba1bd904941",
+                  "name": "Программирование\nна языке Java",
+                  "kind": "subject",
+                  "style": {},
+                  "category": "22863632-e633-4dbc-adb3-3f6beb8c692d"
+                }
+              ],
+              "spacing": 18,
+              "inset": 43,
+              "offset": 27,
+              "trailing": -7
+            },
+            {
+              "id": "5924a4d5-9dca-4ff8-bf83-96a30c4a6827",
+              "name": "Иностранный язык",
+              "kind": "subject",
+              "style": {},
+              "category": "31243484-b673-4395-9a65-d9e211ad7783"
+            },
+            {
+              "id": "90123210-dc40-4e04-b94d-0df3f0186d55",
+              "name": "Прикладная\nфизическая культура",
+              "kind": "subject",
+              "style": {},
+              "category": "31243484-b673-4395-9a65-d9e211ad7783"
+            },
+            {
+              "id": "3729d16a-07d8-4be7-bbed-2468ef576957",
+              "name": "Проектный практикум",
+              "kind": "practice",
+              "style": {},
+              "category": "a1413c9f-7844-4d49-a52d-5b27fe66ceae"
+            }
+          ],
+          "width": 1,
+          "inset": 54,
+          "spacing": 25,
+          "offset": 14
+        }
+      ]
+    },
+    {
+      "id": "fdbb4a69-5843-4f37-969b-db737e3631a0",
+      "name": "2 курс",
+      "kind": "course",
+      "style": {},
+      "items": [
+        {
+          "id": "de7a98f0-b6d3-4b02-af8f-0c2bb268e10b",
+          "name": "3 семестр",
+          "kind": "semester",
+          "style": {},
+          "items": [
+            {
+              "id": "7bd10c64-40c0-44be-81cc-7980e8648190",
+              "name": "Элементы\nдифференциальных\nуравнений",
+              "kind": "subject",
+              "style": {},
+              "category": "4186aa2a-eb7f-41ee-ba1c-bae064ff7394"
+            },
+            {
+              "id": "1676ff73-8037-4191-aadc-f97907262f40",
+              "name": "Теория вероятностей",
+              "kind": "subject",
+              "style": {},
+              "category": "4186aa2a-eb7f-41ee-ba1c-bae064ff7394"
+            },
+            {
+              "id": "c13189f4-57f1-4acd-8a7a-5abbaccce161",
+              "name": "Формальные языки\nи сложность вычислений",
+              "kind": "subject",
+              "style": {},
+              "category": "4186aa2a-eb7f-41ee-ba1c-bae064ff7394"
+            },
+            {
+              "id": "b9b01d5c-bea3-4dff-b0ab-2f7a426664eb",
+              "name": "Цифровизация\nфизических процессов",
+              "kind": "subject",
+              "style": {},
+              "category": "4186aa2a-eb7f-41ee-ba1c-bae064ff7394"
+            },
+            {
+              "id": "afc7dea7-38e6-446f-98c1-a24adc80a28a",
+              "name": "Алгоритмы\nи структуры данных",
+              "kind": "subject",
+              "style": {},
+              "category": "72a4cb05-4174-4596-a916-26d2c69f72cf"
+            },
+            {
+              "id": "ba2e513a-b036-4ad4-a126-185253a3162c",
+              "name": "Практикум по\nалгоритмам и\nструктурам данных",
+              "kind": "subject",
+              "style": {},
+              "category": "72a4cb05-4174-4596-a916-26d2c69f72cf"
+            },
+            {
+              "id": "01ced351-9f20-4c9c-baab-8e9d0e7fda0e",
+              "name": "Базы данных",
+              "kind": "subject",
+              "style": {},
+              "category": "4186aa2a-eb7f-41ee-ba1c-bae064ff7394"
+            },
+            {
+              "id": "b47945bc-5f47-4ceb-b018-5ea94f5468f7",
+              "name": "Блок дисциплин по выбору",
+              "kind": "choice",
+              "style": {},
+              "category": "71fd88d7-0d17-42cc-a920-52a34458d046",
+              "number": 1,
+              "count": 1,
+              "items": [
+                {
+                  "id": "c8c5dccd-1387-4ee5-b385-13392cf6e3b5",
+                  "name": "Низкоуровневое\nпрограммирование",
+                  "kind": "subject",
+                  "style": {},
+                  "category": "4186aa2a-eb7f-41ee-ba1c-bae064ff7394"
+                },
+                {
+                  "id": "3d17684b-3ae9-4daa-a81c-214457e139ba",
+                  "name": "Разработка\nоблачных решений",
+                  "kind": "subject",
+                  "style": {},
+                  "category": "ce249138-c951-4789-8e70-34c7ab2b8baa"
+                },
+                {
+                  "id": "ad0d89ac-ccb8-489b-bbe2-516cb13acec8",
+                  "name": "Веб-разработка",
+                  "kind": "subject",
+                  "style": {},
+                  "category": "72a4cb05-4174-4596-a916-26d2c69f72cf"
+                }
+              ],
+              "spacing": 32,
+              "offset": 25,
+              "inset": 28,
+              "trailing": 15
+            },
+            {
+              "id": "4acc44c3-7f5d-4012-9341-12c580da8ec0",
+              "name": "Иностранный язык",
+              "kind": "subject",
+              "style": {},
+              "category": "31243484-b673-4395-9a65-d9e211ad7783"
+            },
+            {
+              "id": "4c189072-5d17-4230-ac35-7f9673cb34a1",
+              "name": "Прикладная\nфизическая культура",
+              "kind": "subject",
+              "style": {},
+              "category": "31243484-b673-4395-9a65-d9e211ad7783"
+            },
+            {
+              "id": "3109cdfc-a83c-4647-823b-9ec87e7f085c",
+              "name": "Проектный практикум",
+              "kind": "practice",
+              "style": {},
+              "category": "a1413c9f-7844-4d49-a52d-5b27fe66ceae"
+            },
+            {
+              "id": "eb15bf69-80f9-4def-9dbe-085fa957ee93",
+              "name": "Факультативы",
+              "kind": "optional",
+              "style": {},
+              "items": [
+                {
+                  "id": "2964a1b5-864f-48e6-81d7-3b1593857abf",
+                  "name": "Python\nпродвинутый уровень",
+                  "kind": "subject",
+                  "style": {},
+                  "category": "72a4cb05-4174-4596-a916-26d2c69f72cf"
+                },
+                {
+                  "id": "e1a69c0e-ac24-4f77-84c2-05604b89c990",
+                  "name": "Программная\nинженерия\nвычислительных\nсистем с\nиспользованием С++",
+                  "kind": "subject",
+                  "style": {},
+                  "category": "4186aa2a-eb7f-41ee-ba1c-bae064ff7394"
+                }
+              ],
+              "spacing": 30,
+              "offset": 25
+            }
+          ],
+          "width": 1,
+          "inset": 53,
+          "spacing": 25,
+          "offset": 14
+        },
+        {
+          "id": "5dfa3e76-6018-4dc3-927b-777204d93fa7",
+          "name": "4 семестр",
+          "kind": "semester",
+          "style": {},
+          "items": [
+            {
+              "id": "8650cf65-2239-46f0-8cd9-434b92905c20",
+              "name": "Гармонический анализ",
+              "kind": "subject",
+              "style": {},
+              "category": "4186aa2a-eb7f-41ee-ba1c-bae064ff7394"
+            },
+            {
+              "id": "2a7e9117-c0fd-4cb5-b011-be5ea9cd7cf3",
+              "name": "Математическая\nстатистика",
+              "kind": "subject",
+              "style": {},
+              "category": "4186aa2a-eb7f-41ee-ba1c-bae064ff7394"
+            },
+            {
+              "id": "d1f86c26-d18d-471a-8942-cae9bd0a9abd",
+              "name": "Цифровизация\nфизических процессов",
+              "kind": "subject",
+              "style": {},
+              "category": "4186aa2a-eb7f-41ee-ba1c-bae064ff7394"
+            },
+            {
+              "id": "ffd741c3-47d7-4748-ba1f-2f07b19b618b",
+              "name": "Сетевые технологии",
+              "kind": "subject",
+              "style": {},
+              "category": "4186aa2a-eb7f-41ee-ba1c-bae064ff7394"
+            },
+            {
+              "id": "3f191a08-8025-4151-9865-bb5072738b36",
+              "name": "Основы машинного\nобучения",
+              "kind": "subject",
+              "style": {},
+              "category": "22863632-e633-4dbc-adb3-3f6beb8c692d"
+            },
+            {
+              "id": "5fde9414-bee4-4836-a34c-fce007345e13",
+              "name": "Язык программирования\n(продолжение)",
+              "kind": "group",
+              "style": {},
+              "items": [
+                {
+                  "id": "157a32d6-6c6a-4ab2-9a99-6c3ec903f596",
+                  "name": "Многопоточная\nсинхронизация С++",
+                  "kind": "subject",
+                  "style": {},
+                  "category": "72a4cb05-4174-4596-a916-26d2c69f72cf"
+                },
+                {
+                  "id": "419cefd1-9fc3-4611-83ac-bfeb85f464ed",
+                  "name": "Многопоточная\nсинхронизация Java",
+                  "kind": "subject",
+                  "style": {},
+                  "category": "4186aa2a-eb7f-41ee-ba1c-bae064ff7394"
+                }
+              ],
+              "spacing": 18,
+              "inset": 43,
+              "offset": 27,
+              "offsetBefore": -18
+            },
+            {
+              "id": "9fcfecff-b943-492f-8c0d-e9f7fd32379b",
+              "name": "Блок дисциплин по выбору",
+              "kind": "choice",
+              "style": {},
+              "category": "71fd88d7-0d17-42cc-a920-52a34458d046",
+              "number": 2,
+              "count": 1,
+              "items": [
+                {
+                  "id": "d722565b-1d30-4484-b682-db9088c92a1f",
+                  "name": "Вычисления на\nграфических\nпроцессорах\nпри помощи C++/CUDA",
+                  "kind": "subject",
+                  "style": {},
+                  "category": "72a4cb05-4174-4596-a916-26d2c69f72cf"
+                },
+                {
+                  "id": "051e95c0-a828-4f0b-b6d2-511929bc889d",
+                  "name": "Ядро Linux",
+                  "kind": "subject",
+                  "style": {},
+                  "category": "ce249138-c951-4789-8e70-34c7ab2b8baa"
+                },
+                {
+                  "id": "0729d789-234a-4622-9c3c-5b1caf165ec5",
+                  "name": "Мобильная разработка.\nЧасть 1",
+                  "kind": "subject",
+                  "style": {},
+                  "category": "7bfb788d-fb75-4109-bc36-6926b9f17522"
+                }
+              ],
+              "spacing": 25,
+              "offset": 25,
+              "inset": 28
+            },
+            {
+              "id": "0e6031eb-a050-40b3-b07f-2a73e4ea1104",
+              "name": "Иностранный язык",
+              "kind": "subject",
+              "style": {},
+              "category": "31243484-b673-4395-9a65-d9e211ad7783"
+            },
+            {
+              "id": "fb506f51-661a-4c38-bbc7-fc2adaed4853",
+              "name": "Прикладная\nфизическая культура",
+              "kind": "subject",
+              "style": {},
+              "category": "31243484-b673-4395-9a65-d9e211ad7783"
+            },
+            {
+              "id": "ab21092b-bd71-4055-ab3a-27d35d8afa0f",
+              "name": "Проектный практикум",
+              "kind": "practice",
+              "style": {},
+              "category": "a1413c9f-7844-4d49-a52d-5b27fe66ceae"
+            },
+            {
+              "id": "b2a0c665-6a4e-4e90-a3b2-84953691181f",
+              "name": "Факультативы",
+              "kind": "optional",
+              "style": {},
+              "items": [
+                {
+                  "id": "2f57e18b-52c5-46a6-81ff-2e1399f97642",
+                  "name": "Программная\nинженерия\nвычислительных\nсистем с\nиспользованием С++",
+                  "kind": "subject",
+                  "style": {},
+                  "category": "4186aa2a-eb7f-41ee-ba1c-bae064ff7394"
+                }
+              ],
+              "spacing": 30,
+              "offset": 25
+            }
+          ],
+          "width": 1,
+          "inset": 43,
+          "spacing": 25,
+          "offset": 14
+        }
+      ]
+    },
+    {
+      "id": "af9bfccd-ef0f-4a56-9f6a-31127512b6c1",
+      "name": "3 курс",
+      "kind": "course",
+      "style": {},
+      "items": [
+        {
+          "id": "4ff96236-47b7-4e8f-84dc-d329a2840b2a",
+          "name": "5 семестр",
+          "kind": "semester",
+          "style": {},
+          "items": [
+            {
+              "id": "5b3ba07b-5a87-4c19-87a6-278cff24d638",
+              "name": "Язык программирования\n(Выбор)",
+              "kind": "group",
+              "style": {},
+              "items": [
+                {
+                  "id": "089e6200-aaf9-4c92-a77f-803a787f3e0d",
+                  "name": "Программирование\nна Rust",
+                  "kind": "subject",
+                  "style": {},
+                  "category": "72a4cb05-4174-4596-a916-26d2c69f72cf"
+                },
+                {
+                  "id": "103726fc-2842-4cab-a508-a148aba45e91",
+                  "name": "Программирование\nна языке Go",
+                  "kind": "subject",
+                  "style": {},
+                  "category": "22863632-e633-4dbc-adb3-3f6beb8c692d"
+                }
+              ],
+              "spacing": 18,
+              "inset": 43,
+              "offset": 27
+            },
+            {
+              "id": "d7a9192c-bf51-4f77-baff-47f6d72e3443",
+              "name": "Основы машинного\nобучения",
+              "kind": "subject",
+              "style": {},
+              "category": "22863632-e633-4dbc-adb3-3f6beb8c692d"
+            },
+            {
+              "id": "8c5eaf2e-4060-42d7-bd8a-22ef00e43a82",
+              "name": "Введение в\nтехнологии DevOps",
+              "kind": "subject",
+              "style": {},
+              "category": "22863632-e633-4dbc-adb3-3f6beb8c692d"
+            },
+            {
+              "id": "5344e709-821c-42c1-9372-058e2004bef8",
+              "name": "Теория Информации",
+              "kind": "subject",
+              "style": {},
+              "category": "4186aa2a-eb7f-41ee-ba1c-bae064ff7394"
+            },
+            {
+              "id": "7d9efdad-6e59-4d6c-8dc2-b236999c58b1",
+              "name": "Блок дисциплин по выбору",
+              "kind": "choice",
+              "style": {},
+              "category": "71fd88d7-0d17-42cc-a920-52a34458d046",
+              "number": 3,
+              "count": 1,
+              "items": [
+                {
+                  "id": "8db1855d-b6be-4d0c-9af5-d3ec831b61c9",
+                  "name": "Технологии баз данных.\nЧасть 1",
+                  "kind": "subject",
+                  "style": {},
+                  "category": "72a4cb05-4174-4596-a916-26d2c69f72cf"
+                },
+                {
+                  "id": "891cd125-8537-4fa2-b329-57abc8c844a9",
+                  "name": "Основы дизайна\nи UX/UI проектирование",
+                  "kind": "subject",
+                  "style": {},
+                  "category": "4186aa2a-eb7f-41ee-ba1c-bae064ff7394"
+                },
+                {
+                  "id": "176ee6a2-039d-49e9-aef8-cb82ef233ab9",
+                  "name": "Методы оптимизации",
+                  "kind": "subject",
+                  "style": {},
+                  "category": "4186aa2a-eb7f-41ee-ba1c-bae064ff7394"
+                }
+              ],
+              "spacing": 26,
+              "offset": 25,
+              "inset": 28,
+              "trailing": 15
+            },
+            {
+              "id": "6fbf3d2d-c8ad-48e9-9636-1fe33856eb4b",
+              "name": "Блок дисциплин по выбору",
+              "kind": "choice",
+              "style": {},
+              "category": "71fd88d7-0d17-42cc-a920-52a34458d046",
+              "number": 4,
+              "count": 1,
+              "items": [
+                {
+                  "id": "5e18b26a-1ff5-4aac-8f08-b6b210ea2ca7",
+                  "name": "Разработка\nраспределённых\nсистем",
+                  "kind": "subject",
+                  "style": {},
+                  "category": "72a4cb05-4174-4596-a916-26d2c69f72cf"
+                },
+                {
+                  "id": "335a97f0-f0ac-44eb-aa77-8191863fc138",
+                  "name": "Прикладная статистика\nи анализ временных\nрядов",
+                  "kind": "subject",
+                  "style": {},
+                  "category": "22863632-e633-4dbc-adb3-3f6beb8c692d"
+                },
+                {
+                  "id": "6d541286-02d7-4a56-8512-15c881845b3d",
+                  "name": "Мобильная разработка.\nЧасть 2",
+                  "kind": "subject",
+                  "style": {},
+                  "category": "7bfb788d-fb75-4109-bc36-6926b9f17522"
+                }
+              ],
+              "spacing": 26,
+              "offset": 25,
+              "inset": 28,
+              "trailing": 15
+            },
+            {
+              "id": "fa208b3f-a722-42e6-af87-99fe28f1b28a",
+              "name": "Иностранный язык",
+              "kind": "subject",
+              "style": {},
+              "category": "31243484-b673-4395-9a65-d9e211ad7783"
+            },
+            {
+              "id": "7fff276e-c6d7-4dad-82c5-57feebe5daa5",
+              "name": "Прикладная\nфизическая культура",
+              "kind": "subject",
+              "style": {},
+              "category": "31243484-b673-4395-9a65-d9e211ad7783"
+            },
+            {
+              "id": "8e4b39b7-bf31-44ae-8cc1-9e9db1e630d5",
+              "name": "Проектный практикум",
+              "kind": "practice",
+              "style": {},
+              "category": "a1413c9f-7844-4d49-a52d-5b27fe66ceae"
+            },
+            {
+              "id": "e0f31a00-8d94-4b38-8486-5376c1b05bdc",
+              "name": "Итоговый экзамен\nпо математике",
+              "kind": "exam",
+              "style": {}
+            }
+          ],
+          "width": 1,
+          "inset": 48,
+          "spacing": 25,
+          "offset": 14
+        },
+        {
+          "id": "e0bff4f3-0fc8-4b9e-aa6e-82e547937e03",
+          "name": "6 семестр",
+          "kind": "semester",
+          "style": {},
+          "items": [
+            {
+              "id": "a8950b3e-bfb1-41ea-8df2-00f4a86f2e7e",
+              "name": "Архитектура и дизайн ПО\n(High Load)",
+              "kind": "subject",
+              "style": {},
+              "category": "22863632-e633-4dbc-adb3-3f6beb8c692d"
+            },
+            {
+              "id": "505c9960-4d9a-47bf-b7e7-67f094afb24e",
+              "name": "Инженерные требования\nк ПО",
+              "kind": "subject",
+              "style": {},
+              "category": "ce249138-c951-4789-8e70-34c7ab2b8baa"
+            },
+            {
+              "id": "7fc63196-f409-43dc-8a6e-6d9fc8ecf4ad",
+              "name": "Блок дисциплин по выбору",
+              "kind": "choice",
+              "style": {},
+              "category": "71fd88d7-0d17-42cc-a920-52a34458d046",
+              "number": 5,
+              "count": 1,
+              "items": [
+                {
+                  "id": "e7e7de96-961b-4f17-bd3b-4f4ea05e7dd9",
+                  "name": "Инфраструктура\nмашинного обучения",
+                  "kind": "subject",
+                  "style": {},
+                  "category": "7bfb788d-fb75-4109-bc36-6926b9f17522"
+                },
+                {
+                  "id": "0fc49b8a-71ca-4df7-9345-958c266afed9",
+                  "name": "Современные\nметоды DevOps",
+                  "kind": "subject",
+                  "style": {},
+                  "category": "22863632-e633-4dbc-adb3-3f6beb8c692d"
+                },
+                {
+                  "id": "103f836a-4975-4a67-b19d-f6299400f1b8",
+                  "name": "Разработка средств\nразработки",
+                  "kind": "subject",
+                  "style": {},
+                  "category": "ce249138-c951-4789-8e70-34c7ab2b8baa"
+                }
+              ],
+              "spacing": 26,
+              "offset": 25,
+              "inset": 28
+            },
+            {
+              "id": "b1b7a29a-fa50-4fc3-8eb7-91e15938174c",
+              "name": "Блок дисциплин по выбору",
+              "kind": "choice",
+              "style": {},
+              "category": "71fd88d7-0d17-42cc-a920-52a34458d046",
+              "number": 6,
+              "count": 1,
+              "items": [
+                {
+                  "id": "f8798d40-2915-47dd-87c6-a6265d87142b",
+                  "name": "Обработка\nестественного языка",
+                  "kind": "subject",
+                  "style": {},
+                  "category": "22863632-e633-4dbc-adb3-3f6beb8c692d"
+                },
+                {
+                  "id": "b2caef2c-2b30-494e-b2f7-8fc1ce228def",
+                  "name": "Разработка на GPU",
+                  "kind": "subject",
+                  "style": {},
+                  "category": "72a4cb05-4174-4596-a916-26d2c69f72cf"
+                },
+                {
+                  "id": "02656707-d04f-4457-a2dd-006c45046e70",
+                  "name": "Мобильная разработка.\nЧасть 3",
+                  "kind": "subject",
+                  "style": {},
+                  "category": "7bfb788d-fb75-4109-bc36-6926b9f17522"
+                }
+              ],
+              "spacing": 26,
+              "offset": 25,
+              "inset": 28
+            },
+            {
+              "id": "9d27d3f2-f52b-4a2e-ab43-915ae80b2c07",
+              "name": "Блок дисциплин по выбору",
+              "kind": "choice",
+              "style": {},
+              "category": "71fd88d7-0d17-42cc-a920-52a34458d046",
+              "number": 7,
+              "count": 1,
+              "items": [
+                {
+                  "id": "a95091e7-291a-49af-873e-6c516944d6b2",
+                  "name": "Технологии баз данных.\nЧасть 2",
+                  "kind": "subject",
+                  "style": {},
+                  "category": "72a4cb05-4174-4596-a916-26d2c69f72cf"
+                },
+                {
+                  "id": "0ebda946-d89f-4e52-9276-88224eadbe41",
+                  "name": "Рекомендательные\nсистемы",
+                  "kind": "subject",
+                  "style": {},
+                  "category": "22863632-e633-4dbc-adb3-3f6beb8c692d"
+                },
+                {
+                  "id": "378ff01b-de16-45bb-a311-1c4160fbf6bb",
+                  "name": "Основы дизайна",
+                  "kind": "subject",
+                  "style": {},
+                  "category": "7bfb788d-fb75-4109-bc36-6926b9f17522"
+                }
+              ],
+              "spacing": 26,
+              "offset": 25,
+              "inset": 28
+            },
+            {
+              "id": "fd191e37-be13-487e-9a7e-875af36d6ab2",
+              "name": "Иностранный язык",
+              "kind": "subject",
+              "style": {},
+              "category": "31243484-b673-4395-9a65-d9e211ad7783"
+            },
+            {
+              "id": "edbe4dd8-f8f9-4033-b668-c644b71b0cca",
+              "name": "Прикладная\nфизическая культура",
+              "kind": "subject",
+              "style": {},
+              "category": "31243484-b673-4395-9a65-d9e211ad7783"
+            },
+            {
+              "id": "3a1f28fd-1b89-40e1-8d4a-e2b00378e138",
+              "name": "Экономика",
+              "kind": "subject",
+              "style": {},
+              "category": "31243484-b673-4395-9a65-d9e211ad7783"
+            },
+            {
+              "id": "3b517caa-dd7a-427b-8157-d8f67091aaf4",
+              "name": "Проектный практикум",
+              "kind": "practice",
+              "style": {},
+              "category": "a1413c9f-7844-4d49-a52d-5b27fe66ceae"
+            }
+          ],
+          "width": 1,
+          "inset": 47,
+          "spacing": 25,
+          "offset": 17
+        }
+      ]
+    },
+    {
+      "id": "3ebaac33-495b-4541-91ce-5b2a2d780652",
+      "name": "4 курс",
+      "kind": "course",
+      "style": {},
+      "items": [
+        {
+          "id": "880396aa-1d33-4e57-8960-67e2ad0fc1a8",
+          "name": "7 семестр",
+          "kind": "semester",
+          "style": {},
+          "items": [
+            {
+              "id": "32a05f94-9243-491d-be30-9bb7c822b563",
+              "name": "Информационная\nбезопасность",
+              "kind": "subject",
+              "style": {},
+              "category": "72a4cb05-4174-4596-a916-26d2c69f72cf"
+            },
+            {
+              "id": "e97a76d6-6758-4363-92c7-e8d6b7a0278d",
+              "name": "Soft Skills",
+              "kind": "subject",
+              "style": {},
+              "category": "7bfb788d-fb75-4109-bc36-6926b9f17522"
+            },
+            {
+              "id": "150a6f75-0c9d-4d7c-9ea9-bac0141d1a78",
+              "name": "Методология научных\nисследований",
+              "kind": "subject",
+              "style": {},
+              "category": "4186aa2a-eb7f-41ee-ba1c-bae064ff7394"
+            },
+            {
+              "id": "de8c8e4d-93d4-4410-83d3-619ae2ad8617",
+              "name": "Блок дисциплин по выбору",
+              "kind": "choice",
+              "style": {},
+              "category": "71fd88d7-0d17-42cc-a920-52a34458d046",
+              "number": 8,
+              "count": 2,
+              "items": [
+                {
+                  "id": "2ae56bd0-b681-4d47-8753-08da8353ca3d",
+                  "name": "Компьютерное зрение",
+                  "kind": "subject",
+                  "style": {},
+                  "category": "22863632-e633-4dbc-adb3-3f6beb8c692d"
+                },
+                {
+                  "id": "08ea6bce-b2a9-4222-beee-4f4725926fc3",
+                  "name": "Компьютерные сети\nв промышленном ПО",
+                  "kind": "subject",
+                  "style": {},
+                  "category": "ce249138-c951-4789-8e70-34c7ab2b8baa"
+                },
+                {
+                  "id": "59e0e5d9-2b9f-40e8-942c-fb5d2f00500c",
+                  "name": "Криптография. Часть 1",
+                  "kind": "subject",
+                  "style": {},
+                  "category": "72a4cb05-4174-4596-a916-26d2c69f72cf"
+                },
+                {
+                  "id": "9170a24d-9e94-4e96-8a0f-3f01ef6c563c",
+                  "name": "Генеративные модели",
+                  "kind": "subject",
+                  "style": {},
+                  "category": "7bfb788d-fb75-4109-bc36-6926b9f17522"
+                },
+                {
+                  "id": "cffabce3-afb1-4cc8-9c21-010c0f35a878",
+                  "name": "Проектирование\nкорпоративной\nархитектуры",
+                  "kind": "subject",
+                  "style": {},
+                  "category": "7bfb788d-fb75-4109-bc36-6926b9f17522"
+                },
+                {
+                  "id": "b0537bd2-c436-4a69-b32a-1b76e0f8a34f",
+                  "name": "Корпоративные\nхранилища данных",
+                  "kind": "subject",
+                  "style": {},
+                  "category": "ce249138-c951-4789-8e70-34c7ab2b8baa"
+                },
+                {
+                  "id": "5271cf6a-8a03-4027-b131-6a1a32db75ee",
+                  "name": "Разработка ИИ-агентов",
+                  "kind": "subject",
+                  "style": {},
+                  "category": "22863632-e633-4dbc-adb3-3f6beb8c692d"
+                }
+              ],
+              "spacing": 22,
+              "offset": 34,
+              "inset": 28
+            },
+            {
+              "id": "ab636a12-a103-46ee-bb63-12f8bd14faa3",
+              "name": "Иностранный язык",
+              "kind": "subject",
+              "style": {},
+              "category": "31243484-b673-4395-9a65-d9e211ad7783"
+            },
+            {
+              "id": "2f9994a6-5d9b-4464-b6c4-842988e8546f",
+              "name": "Историко-философские дисциплины",
+              "kind": "history",
+              "style": {},
+              "category": "31243484-b673-4395-9a65-d9e211ad7783",
+              "count": 1,
+              "items": [
+                {
+                  "id": "fb1cb1de-88ba-445f-b450-1a8be3ad26bb",
+                  "name": "История России:\nистория и философия\nнауки и технологий",
+                  "kind": "subject",
+                  "style": {},
+                  "category": "31243484-b673-4395-9a65-d9e211ad7783"
+                },
+                {
+                  "id": "c6faafe5-70ae-4101-8936-74816ba579f3",
+                  "name": "История России:\nистория и философия\nкультуры",
+                  "kind": "subject",
+                  "style": {},
+                  "category": "31243484-b673-4395-9a65-d9e211ad7783"
+                },
+                {
+                  "id": "2ee62fc5-0130-4517-9921-b5414291bee1",
+                  "name": "История России:\nфилософские проблемы\nвзаимодействия\nРоссии и мира",
+                  "kind": "subject",
+                  "style": {},
+                  "category": "31243484-b673-4395-9a65-d9e211ad7783"
+                }
+              ],
+              "detail": "",
+              "summary": "Историко-филосовские\nдисциплины\n(блок по выбору)",
+              "spacing": 22,
+              "offset": 20
+            },
+            {
+              "id": "f665581c-f434-4b84-a6bd-f80e26f20857",
+              "name": "Проектный практикум",
+              "kind": "practice",
+              "style": {},
+              "category": "a1413c9f-7844-4d49-a52d-5b27fe66ceae"
+            },
+            {
+              "id": "79a5c638-de15-40f5-9068-ed1ecd8edc87",
+              "name": "Итоговый экзамен\nпо специализации",
+              "kind": "exam",
+              "style": {}
+            }
+          ],
+          "width": 1,
+          "inset": 40,
+          "spacing": 25,
+          "offset": 17
+        },
+        {
+          "id": "b271f818-1bb9-4664-9c8c-f49c08a2c895",
+          "name": "8 семестр",
+          "kind": "semester",
+          "style": {},
+          "items": [
+            {
+              "id": "6d013ed0-5ee3-4932-8b31-017178f40f8a",
+              "name": "Управление\nИТ-проектами\nи продуктами",
+              "kind": "subject",
+              "style": {},
+              "category": "22863632-e633-4dbc-adb3-3f6beb8c692d"
+            },
+            {
+              "id": "a7b49620-ec0b-4047-adc6-725a7994493a",
+              "name": "Блок дисциплин по выбору",
+              "kind": "choice",
+              "style": {},
+              "category": "71fd88d7-0d17-42cc-a920-52a34458d046",
+              "number": 9,
+              "count": 2,
+              "items": [
+                {
+                  "id": "8c4a7d71-c478-42e1-b89e-a8faba524227",
+                  "name": "Технологии Big Data",
+                  "kind": "subject",
+                  "style": {},
+                  "category": "22863632-e633-4dbc-adb3-3f6beb8c692d"
+                },
+                {
+                  "id": "9722a13b-6757-4e77-9723-ffd08f1f49fd",
+                  "name": "Символьный ИИ",
+                  "kind": "subject",
+                  "style": {},
+                  "category": "4186aa2a-eb7f-41ee-ba1c-bae064ff7394"
+                },
+                {
+                  "id": "cc240b11-451b-4294-9289-d80060d2186a",
+                  "name": "Криптография. Часть 2",
+                  "kind": "subject",
+                  "style": {},
+                  "category": "72a4cb05-4174-4596-a916-26d2c69f72cf"
+                },
+                {
+                  "id": "1a4344fa-a2df-4444-9087-1b4b3fe1d567",
+                  "name": "Прикладные задачи\nмашинного обучения",
+                  "kind": "subject",
+                  "style": {},
+                  "category": "22863632-e633-4dbc-adb3-3f6beb8c692d"
+                },
+                {
+                  "id": "cd5e5d7c-2110-43db-9e45-2a37872edbf7",
+                  "name": "Логика\nи критическое мышление",
+                  "kind": "subject",
+                  "style": {},
+                  "category": "4186aa2a-eb7f-41ee-ba1c-bae064ff7394"
+                },
+                {
+                  "id": "63e3ee22-8998-4bd7-bac5-62d8c07a2c34",
+                  "name": "Компьютерная графика",
+                  "kind": "subject",
+                  "style": {},
+                  "category": "7bfb788d-fb75-4109-bc36-6926b9f17522"
+                },
+                {
+                  "id": "42c2df3e-06f3-4917-b2db-2ad84c8b1f56",
+                  "name": "Эксплуатация моделей\nмашинного обучения",
+                  "kind": "subject",
+                  "style": {},
+                  "category": "22863632-e633-4dbc-adb3-3f6beb8c692d"
+                }
+              ],
+              "spacing": 22,
+              "offset": 34,
+              "inset": 28,
+              "offsetBefore": 3
+            },
+            {
+              "id": "d3941b87-f238-4945-82ef-d0a7ffce9e67",
+              "name": "Иностранный язык",
+              "kind": "subject",
+              "style": {},
+              "category": "31243484-b673-4395-9a65-d9e211ad7783"
+            },
+            {
+              "id": "f59f5faa-9862-4b13-a431-368816767061",
+              "name": "Историко-философские дисциплины",
+              "kind": "history",
+              "style": {},
+              "category": "31243484-b673-4395-9a65-d9e211ad7783",
+              "count": 1,
+              "items": [
+                {
+                  "id": "4ee716d9-c2d6-497c-be21-1a522d8a3445",
+                  "name": "История России:\nистория и философия\nнауки и технологий",
+                  "kind": "subject",
+                  "style": {},
+                  "category": "31243484-b673-4395-9a65-d9e211ad7783"
+                },
+                {
+                  "id": "2cc5687a-f506-48f7-a373-2a75741ada67",
+                  "name": "История России:\nистория и философия\nкультуры",
+                  "kind": "subject",
+                  "style": {},
+                  "category": "31243484-b673-4395-9a65-d9e211ad7783"
+                },
+                {
+                  "id": "a85e6196-eb9c-4518-9be1-81692c300e22",
+                  "name": "История России:\nфилософские проблемы\nвзаимодействия\nРоссии и мира",
+                  "kind": "subject",
+                  "style": {},
+                  "category": "31243484-b673-4395-9a65-d9e211ad7783"
+                }
+              ],
+              "detail": "Историко-философские\nдисциплины (продолжение)",
+              "summary": "Историко-филосовские\nдисциплины\n(блок по выбору)",
+              "spacing": 22,
+              "offset": 20
+            },
+            {
+              "id": "18a923b2-ef67-440a-847a-033b3a5f953b",
+              "name": "Проектный практикум",
+              "kind": "practice",
+              "style": {},
+              "category": "a1413c9f-7844-4d49-a52d-5b27fe66ceae"
+            },
+            {
+              "id": "68d6fa6e-3760-4c7b-99cb-b6f0ae25bc13",
+              "name": "ГИА, ВКР",
+              "kind": "exam",
+              "style": {}
+            }
+          ],
+          "width": 1,
+          "inset": 52,
+          "spacing": 25,
+          "offset": 17
+        }
+      ]
+    }
+  ]
+}
